@@ -1,2 +1,2 @@
 export const SENTENCE =
-  "Fourth 2 AM visit logged: nothing in here has moved except my opinion of you.";
+  "2:12 AM, visit 4: the light and I have stopped pretending to be surprised.";
