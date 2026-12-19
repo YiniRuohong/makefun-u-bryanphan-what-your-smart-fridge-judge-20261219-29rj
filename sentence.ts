@@ -1,2 +1,2 @@
 export const SENTENCE =
-  "It is 2 AM, this is your fourth visit, and you are still empty-handed; I think we both know the fridge is not the problem.";
+  "Fourth 2 AM visit logged: nothing in here has moved except my opinion of you.";

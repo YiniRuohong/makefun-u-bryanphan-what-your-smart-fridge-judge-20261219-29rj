@@ -14,6 +14,9 @@ export function validate(text: string): Validation {
 
 async function main(): Promise<void> {
   const target = resolve(process.env.MAKEFUN_OUTPUT ?? "/output/entry.txt");
+  if (SENTENCE.length < 1 || SENTENCE.length > 199 || SENTENCE !== SENTENCE.trimEnd()) {
+    throw new Error("sentence must be 1-199 characters with no trailing whitespace");
+  }
   const verdict = validate(SENTENCE);
   if (!verdict.ok) {
     console.error(`invalid sentence: ${verdict.reason}`);
